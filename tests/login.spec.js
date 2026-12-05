@@ -1,6 +1,6 @@
 const {test,expect} = require('@playwright/test');
-const {InventoryPage} = require('../page/InventoryPage');
-const {LoginPage} = require('../page/LoginPage');
+const {InventoryPage} = require('../pages/InventoryPage');
+const {LoginPage} = require('../pages/LoginPage');
 
  let loginPage;
  let inventoryPage;
